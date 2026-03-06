@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #312e81,
+    #18323e
+  );
+  background-size: 400% 400%;
+  animation: neonBG 12s ease infinite;
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+@keyframes neonBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 10%;
+  background: #020617;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 100;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 10%;
+  min-height: 100vh;
+}
+
+.hero-text h1 span {
+  color: #38bdf8;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #38bdf8;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  background: #0ea5e9;
+}
+
+.hero-img img {
+  width: 300px;
+  border-radius: 50%;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* About */
+/* .about {
+  padding: 80px 10%;
+  text-align: center;
+} */
+.about {
+  padding: 100px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.about-box {
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 15px;
+
+  /* Glass / Box effect */
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+/* Hover animation */
+.about-box:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.6);
+}
+
+.about-box h2 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #38bdf8;
+}
+
+.about-box p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #e5e7eb;
+}
+
+
+/* Projects */
+.projects {
+  padding: 80px 10%;
+  background: #020617;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #0f172a;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(56,189,248,0.3);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* Contact */
+.contact {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+footer {
+  background: #020617;
+  text-align: center;
+  padding: 15px;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img {
+    margin-top: 30px;
+  }
+}   
+/* Contact Form */
+.contact{
+  padding: 80px 10%;
+  display: flex;
+  justify-content: center;
+}
+ .contact-box{
+  max-width: 600px;
+  width: 100%;
+  padding: 40px;
+  border-radius: 15px;
+
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+  transition: 0.4s ease;
+
+
+
+ }
+ .contact-box:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
+ }
+  .contact-box h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #38bdf8;
+  }
+  .contact-box form {
+    display: flex;
+    flex-direction: column;
+  }
+  .name, .email, .phone, .message {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(105, 0, 0, 0.4);
+    /* border-radius: 5px; */
+    font-size: 16px;
+  }
+
